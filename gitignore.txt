@@ -1,0 +1,4 @@
+/.venv
+/data
+/data_preap.py
+/myntra_data.csv
